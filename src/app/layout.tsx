@@ -15,8 +15,10 @@ export const metadata: Metadata = {
   keywords: ["strategy","game theory","competitive advantage","moat","positioning","strategic planning","战略","博弈论","竞争优势","护城河"],
   authors: [{ name: "Gewenbo", url: "https://psyverse.fun" }],
   alternates: { canonical: "/", languages: { en: "/", "zh-CN": "/", "x-default": "/" } },
-  openGraph: { title: "Strategy OS", description: "Competitive thinking, game theory, and long-horizon planning.", url: "https://strategy-os.psyverse.fun/", siteName: "Psyverse", type: "website" },
-  twitter: { card: "summary_large_image", title: "Strategy OS", description: "A system for competitive thinking." },
+  openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Strategy OS · 战略操作系统" }], title: "Strategy OS", description: "Competitive thinking, game theory, and long-horizon planning.", url: "https://strategy-os.psyverse.fun/", siteName: "Psyverse", type: "website" },
+  twitter: {
+    images: ["/twitter-image.png"], card: "summary_large_image", title: "Strategy OS", description: "A system for competitive thinking." },
   robots: { index: true, follow: true },
   other: { "theme-color": "#0a0c0e" },
 };
